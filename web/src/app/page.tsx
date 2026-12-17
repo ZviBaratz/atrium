@@ -34,10 +34,13 @@ export default function Home() {
         </div>
       </header>
       <main className={styles.main}>
-        
-        
+        <p className={styles.deprecationNotice} role="note">
+          Atrium is deprecated and no longer maintained. See the{" "}
+          <a href="https://github.com/ZviBaratz/atrium#readme">README</a>.
+        </p>
+
         <p className={styles.tagline}>
-          Manage multiple AI agents like <span className={styles.highlight}>Claude Code</span>, <span className={styles.highlight}>Codex</span>, and <span className={styles.highlight}>Aider</span>. <br/><span className={styles.tenx}>10x</span> your productivity
+          Manage multiple AI agents like <span className={styles.highlight}>Claude Code</span>, <span className={styles.highlight}>Codex</span>, and <span className={styles.highlight}>Aider</span>.
         </p>
 
         <div className={styles.installation}>
