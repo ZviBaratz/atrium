@@ -1,31 +1,7 @@
 # Security Policy
 
-## Supported versions
-
-Atrium is pre-1.0 and released from `main`. Security fixes land on the latest
-release; please reproduce on the most recent version before reporting.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| latest  | :white_check_mark: |
-| < latest | :x:               |
-
-## Reporting a vulnerability
-
-**Please do not open public issues for security problems.**
-
-Use GitHub's private vulnerability reporting:
-
-1. Go to the [Security tab](https://github.com/ZviBaratz/atrium/security/advisories)
-   of this repository.
-2. Click **Report a vulnerability**.
-
-If you cannot use that channel, email **z.baratz@gmail.com** with details and,
-ideally, a minimal reproduction. You can expect an initial response within a few
-days. Please allow reasonable time for a fix before any public disclosure.
-
-When reporting, include the Atrium version (`atrium version`), your OS, and the
-steps to reproduce.
+Atrium is deprecated and no longer maintained. No version receives security fixes, and
+reports are not being handled.
 
 ## Verifying releases
 
